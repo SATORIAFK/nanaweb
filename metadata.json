@@ -1,0 +1,6 @@
+{
+  "name": "Nana's Little Universe",
+  "description": "A gentle, watercolor storybook 2D narrative exploration game set in the Rose Meadow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
